@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="06ca8b0a-bb44-42a7-9952-96e8ee4e8a07" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PluginClass.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PluginProject.csproj" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/PluginSolution.sln" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000006628" />
+      <entry key="S5" value="1.0000312978931079" />
+      <entry key="S10" value="1.0136746992391752" />
+      <entry key="S30" value="2.280708730669067" />
+      <entry key="S60" value="6.014999968666311" />
+      <entry key="M2" value="12.070112343542558" />
+      <entry key="M5" value="21.8854741403495" />
+      <entry key="M10" value="28.707291904638513" />
+      <entry key="M15" value="31.823375636838815" />
+      <entry key="M30" value="35.53714348664526" />
+      <entry key="H1" value="37.66392138882657" />
+      <entry key="H2" value="38.804264974374156" />
+      <entry key="H4" value="39.395006147434984" />
+      <entry key="D1" value="39.89816021505432" />
+      <entry key="W1" value="39.98542655187397" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.4815312164137442E-263" />
+      <entry key="MS500" value="2.8113104716395183E-53" />
+      <entry key="S2" value="1.1714392465273403E-13" />
+      <entry key="S5" value="1.4787373078256574E-5" />
+      <entry key="S10" value="0.008300613900727083" />
+      <entry key="S30" value="0.6040564313452841" />
+      <entry key="S60" value="1.923561772878994" />
+      <entry key="M2" value="3.8826407955537205" />
+      <entry key="M5" value="6.783108893722831" />
+      <entry key="M10" value="8.519583539502113" />
+      <entry key="M15" value="9.246958270724525" />
+      <entry key="M30" value="10.068673223886655" />
+      <entry key="H1" value="10.519579917741975" />
+      <entry key="H2" value="10.75595921740253" />
+      <entry key="H4" value="10.877003583855778" />
+      <entry key="D1" value="10.979363450790537" />
+      <entry key="W1" value="10.997048541938632" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.8293195458144417" />
+      <entry key="MS500" value="0.963261894020148" />
+      <entry key="S2" value="0.990686158102008" />
+      <entry key="S5" value="0.9963075073206488" />
+      <entry key="S10" value="1.0194253033306728" />
+      <entry key="S30" value="2.867604549607343" />
+      <entry key="S60" value="7.911263372656035" />
+      <entry key="M2" value="15.924841069845792" />
+      <entry key="M5" value="28.64826110165507" />
+      <entry key="M10" value="37.21372946024944" />
+      <entry key="M15" value="41.060701524502115" />
+      <entry key="M30" value="45.60049818004986" />
+      <entry key="H1" value="48.1807016225607" />
+      <entry key="H2" value="49.55878718444979" />
+      <entry key="H4" value="50.27128166454856" />
+      <entry key="D1" value="50.87740096942522" />
+      <entry key="W1" value="50.982457532328795" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 5,
+  "fromUser": false
+}]]></component>
+  <component name="ProjectId" id="3FKAIpp75NfW2rKpdcJBDifQX4J" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.MCP Project settings loaded": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cidr.known.project.marker": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="06ca8b0a-bb44-42a7-9952-96e8ee4e8a07" name="Changes" comment="" />
+      <created>1781813311017</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1781813311017</updated>
+      <workItem from="1781813312380" duration="808000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityProjectConfiguration" hasMinimizedUI="false" />
+  <component name="UnityProjectDiscoverer">
+    <option name="hasUnityReference" value="true" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.OperationCanceledException" breakIfHandledByOtherCode="false" displayValue="System.OperationCanceledException" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.Tasks.TaskCanceledException" breakIfHandledByOtherCode="false" displayValue="System.Threading.Tasks.TaskCanceledException" />
+          <option name="timeStamp" value="2" />
+        </breakpoint>
+        <breakpoint enabled="true" type="DotNet_Exception_Breakpoints">
+          <properties exception="System.Threading.ThreadAbortException" breakIfHandledByOtherCode="false" displayValue="System.Threading.ThreadAbortException" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
