@@ -9,7 +9,10 @@ namespace PluginProject
     {
         private void Awake()
         {
+            // Load
+            
             Logger.LogInfo("Gobma Plugin Loaded!");
+            
         }
     }
 }
